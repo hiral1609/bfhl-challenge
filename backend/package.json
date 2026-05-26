@@ -1,0 +1,25 @@
+{
+  "name": "bfhl-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Bajaj Finserv Health Dev Challenge (Qualifier 1)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "bfhl",
+    "bajaj"
+  ],
+  "author": "Hiral Shah",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

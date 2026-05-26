@@ -1,0 +1,6 @@
+/* Clean reset to avoid Vite default styles interfering with our custom theme */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
